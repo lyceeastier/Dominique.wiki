@@ -5,7 +5,7 @@
     25/01/16
 + Cas d'utilisation terminé
 
-    26/01/16
+    22/01/16
 - 8h-10h
 
 >Début du diagramme de séquence

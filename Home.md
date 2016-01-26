@@ -14,13 +14,13 @@
 #### Mardi 26 Janvier 2016 ####
 ##### 8h-10h #####
 
->Début du diagramme de séquence
+###### Début du diagramme de séquence ######
 * Chauffeur
 * Gestionnaire
 
 ##### 14h-18h #####
 
->Suite du diagramme de séquence avec Momo
+###### Suite du diagramme de séquence avec Momo ######
 * Gestionnaire terminé
 * Chauffeur terminé
 * Timer commencé et terminé

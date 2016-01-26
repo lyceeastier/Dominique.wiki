@@ -7,7 +7,7 @@
 ***
 
 #### Lundi 25 Janvier 2016 ####
-+ Cas d'utilisation terminé
++ Cas d'utilisation terminé avec Momo
 
 ***
 
@@ -20,7 +20,7 @@
 
 ##### 14h-18h #####
 
->Suite du diagramme de séquence (avec l'aide de Momo)
+>Suite du diagramme de séquence avec Momo
 * Gestionnaire terminé
 * Chauffeur terminé
 * Timer commencé et terminé

@@ -16,6 +16,7 @@
 ##### 8h-10h #####
 
 ###### Diagramme de séquence ######
+Commencé
 * Chauffeur
 * Gestionnaire
 

@@ -27,6 +27,7 @@ Commencé :
 * Chauffeur terminé
 * Timer commencé et terminé
 * Usager à faire
-* projet.vpp push sur GitHub
+
+projet.vpp push sur GitHub
 
 ***

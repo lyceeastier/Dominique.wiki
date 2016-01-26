@@ -19,3 +19,8 @@
 - 14h-16h
 
 >Suite du diagramme de séquence
+* Gestionnaire (terminé)
+* Chauffeur (terminé)
+* Timer (commencé et terminé)
+
+***

@@ -8,7 +8,7 @@ Explication du projet par M. Arod
 ***
 
 #### Lundi 25 Janvier 2016 ####
-+ Cas d'utilisation terminé avec Momo
++ Cas d'utilisation terminé avec Mohamed
 
 ***
 
@@ -22,7 +22,7 @@ Commencé :
 
 ##### 14h-18h #####
 
-###### Suite du diagramme de séquence avec Momo ######
+###### Suite du diagramme de séquence avec Mohamed ######
 * Gestionnaire terminé
 * Chauffeur terminé
 * Timer commencé et terminé

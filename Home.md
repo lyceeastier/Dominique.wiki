@@ -8,4 +8,4 @@
 26/01/16
 >Début du diagramme de séquence
 * Chauffeur
-* Gestionnaire
+* Gestionnaire<

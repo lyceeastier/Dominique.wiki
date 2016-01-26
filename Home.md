@@ -5,13 +5,11 @@
     25/01/16
 + Cas d'utilisation terminé
 
-
     26/01/16
-
-8h-10h
+- 8h-10h
 >Début du diagramme de séquence
 * Chauffeur
 * Gestionnaire
 
-14h-16h
+- 14h-16h
 >Suite du diagramme de séquence

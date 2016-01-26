@@ -1,5 +1,5 @@
 #### Jeudi 21 Janvier 2016 ####
-+ Explication de M. Arod
+-Explication de M. Arod
 
 ##### Début du UML ######
 ###### Cas d'utilisation ######

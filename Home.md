@@ -16,11 +16,11 @@
 * Chauffeur
 * Gestionnaire
 
-##### 14h-16h #####
+##### 14h-18h #####
 
->Suite du diagramme de séquence
-* Gestionnaire (terminé)
-* Chauffeur (terminé)
-* Timer (commencé et terminé)
+>Suite du diagramme de séquence (avec l'aide de Momo)
+* Gestionnaire terminé
+* Chauffeur terminé
+* Timer commencé et terminé
 
 ***

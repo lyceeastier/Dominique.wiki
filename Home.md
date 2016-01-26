@@ -1,5 +1,5 @@
 #### Jeudi 21 Janvier 2016 ####
--Explication de M. Arod
+Explication du projet par M. Arod
 
 ##### Début du UML ######
 ###### Cas d'utilisation ######
@@ -26,5 +26,7 @@ Commencé :
 * Gestionnaire terminé
 * Chauffeur terminé
 * Timer commencé et terminé
+* Usager à faire
+* projet.vpp push sur GitHub
 
 ***

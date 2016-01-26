@@ -6,5 +6,6 @@
 * Cas d'utilisation terminé
 
 26/01/16
-* Début du diagramme de séquence
-
+>Début du diagramme de séquence
+* Chauffeur
+* Gestionnaire

@@ -15,7 +15,7 @@
 #### Mardi 26 Janvier 2016 ####
 ##### 8h-10h #####
 
-###### Début du diagramme de séquence ######
+###### Diagramme de séquence ######
 * Chauffeur
 * Gestionnaire
 

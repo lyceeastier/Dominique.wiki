@@ -1,15 +1,16 @@
-#### 21/01/16 ####
+#### Jeudi 21 Janvier 2016 ####
++ Explication de M. Arod
 ##### Début du UML ######
 + Cas d'utilisation commencé
 
 ***
 
-#### 25/01/16 ####
+#### Lundi 25 Janvier 2016 ####
 + Cas d'utilisation terminé
 
 ***
 
-#### 26/01/16 ####
+#### Mardi 26 Janvier 2016 ####
 ##### 8h-10h #####
 
 >Début du diagramme de séquence

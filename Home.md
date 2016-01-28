@@ -31,3 +31,7 @@ Commencé :
 projet.vpp push sur GitHub
 
 ***
+
+#### Jeudi 28 Janvier 2016 ####
+Réinstallation de visual paradigme
+diagramme de séquence terminé

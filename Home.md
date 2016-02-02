@@ -43,3 +43,7 @@ diagramme de séquence terminé
 ###### Diagramme de classes ######
 Commencé :
 * Placement des différentes classes
+
+***
+
+#### Mardi 02 Février 2016 ####

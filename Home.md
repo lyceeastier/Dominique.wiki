@@ -53,9 +53,9 @@ Commencé :
 ###### Diagramme de classes ######
 * liaison entre les classes
 
->J'ai légèrement aidé Manuel dans son code PHP pour un problème d'id et de récupération de données et il m'a expliqué ses idées pour comment il comptait faire son code et ce que chaque parties faisaient.
+>Je me suis penché avec Manuel sur son code PHP pour un problème d'id et de récupération de données. Manu a ensuite résolu le problème en modifiant une variable en lui permettant de prendre la taille des données qu'il souhaite récupérer.
 
 ##### 16h-18h #####
 
 
-___
+***

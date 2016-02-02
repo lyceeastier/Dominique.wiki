@@ -35,3 +35,11 @@ projet.vpp push sur GitHub
 #### Jeudi 28 Janvier 2016 ####
 Réinstallation de visual paradigme
 diagramme de séquence terminé
+
+***
+
+#### Lundi 01 Février 2016 ####
+
+###### Diagramme de classes ######
+Commencé :
+* Placement des différentes classes

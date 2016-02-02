@@ -47,3 +47,14 @@ Commencé :
 ***
 
 #### Mardi 02 Février 2016 ####
+##### 8h-10h #####
+
+###### Diagramme de classes ######
+* liaison entre les classes
+
+>J'ai légèrement aidé Manuel dans son code PHP pour un problème d'id et de récupération de données et il m'a expliqué ses idées pour comment il comptait faire son code et ce que chaque parties faisaient.
+
+##### 16h-18h #####
+
+
+***

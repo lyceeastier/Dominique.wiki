@@ -48,14 +48,9 @@ Commencé :
 ***
 
 #### Mardi 02 Février 2016 ####
-##### 8h-10h #####
-
 ###### Diagramme de classes ######
 * liaison entre les classes
 
 >Je me suis penché avec Manuel sur son code PHP pour un problème d'id et de récupération de données. Manu a ensuite résolu le problème en modifiant une variable en lui permettant de prendre la taille des données qu'il souhaite récupérer.
-
-##### 16h-18h #####
-
 
 ***

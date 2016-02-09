@@ -54,3 +54,11 @@ Commencé :
 >Je me suis penché avec Manuel sur son code PHP pour un problème d'id et de récupération de données. Manu a ensuite résolu le problème en modifiant une variable en lui permettant de prendre la taille des données qu'il souhaite récupérer.
 
 ***
+
+#### Lundi 08 Février 2016 ####
+###### UML ######
+* Aide de M. Arod pour les nom dans le diagramme de séquence
+* Début du changement de nom des classes
+
+***
+

@@ -69,3 +69,15 @@ Commencé :
 
 ***
 
+#### Lundi 29 Février 2016 ####
+###### Programmation ######
+* Installation de xampp
+* Création de la bdd
+>Problème de connexion à apache, j'ai du changer le port par défaut (80) par un port libre (81) mais suite a ce changement personne ne pouvait se connecter a ma bdd.
+
+***
+
+#### Mardi 01 Mars ####
+###### Programmation ######
+>Mr Moulaï a trouver le logiciel a désactiver pour libérer le port 80.
+Suite a la désactivation du logiciel j'ai du redémarrer l'ordinateur.

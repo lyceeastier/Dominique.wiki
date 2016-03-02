@@ -81,4 +81,4 @@ Commencé :
 ###### Programmation ######
 >Mr Moulaï a trouver le logiciel a désactiver pour libérer le port 80.
 Suite a la désactivation du logiciel j'ai du redémarrer l'ordinateur.
-Puis nous avons retentait une connexion a distance et nous avons remarqué que mon firewall bloquait l'accés et qu'il fallait changer 2 lignes dans la config de xampp afin d'autoriser un accés autre que local.
+Puis nous avons retentait une connexion a distance et nous avons remarquait que mon firewall bloquait l'accés et qu'il fallait changer 2 lignes dans la config de xampp afin d'autoriser un accés autre que local.
